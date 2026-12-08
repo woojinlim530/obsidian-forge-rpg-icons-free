@@ -31,7 +31,7 @@ A free, royalty-free **24-icon dark-fantasy sample** from the **Obsidian Forge R
 |---|---|---|
 | **Price** | **Free ($0+)** | **$12** (**$9.60** with code [`PH20`](https://sellerprohq.gumroad.com/l/obsidian-forge-rpg-pro/PH20)) |
 | **Unique RPG Icons** | 24 sample icons | **300 unique dark-fantasy icons (all 10 categories)** |
-| **Icon Resolutions** | 256×256 | **512×512 + 256×256 + Framed 256×256 + 128×128** (`1,256` files) |
+| **Icon Resolutions** | 256×256 | **512×512 + 256×256 + Framed 256×256 + 64×64 + Sprite Atlases** (`1,256` files) |
 | **9-Slice HUD & UI Kit** | — | **Complete 9-Slice PNG & Editable SVG Panels, Slots, 4-State Buttons, HP/MP/Stamina/XP Bars** |
 | **Extra Categories** | — | `+ Quest Relics & Keys` (`09`) + `Monster Drops & Skulls` (`10`) |
 | **Commercial License** | Yes | Yes (Zero attribution required) |

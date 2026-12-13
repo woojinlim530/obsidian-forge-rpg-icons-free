@@ -48,6 +48,8 @@ A free, royalty-free **24-icon dark-fantasy sample** from the **Obsidian Forge R
 
 - **Live Playable RPG Inventory & HUD Demo:** https://woojinlim530.github.io/solo-founder-toolkit/obsidian-forge-rpg/
 - **Full 300-Icon Pro + 9-Slice HUD UI Kit ($9.60 with `PH20`, Reg. $12):** https://sellerprohq.gumroad.com/l/obsidian-forge-rpg-pro/PH20
+- **600-Icon Fantasy + Sci-Fi RPG Mega Bundle (Obsidian Forge 300 + CyberNeon Forge 300 + 2 Full HUD Kits — $15.20 with `PH20`, Save 21%):** https://sellerprohq.gumroad.com/l/rpg-600-icons-mega-bundle/PH20
+- **Free 24-Icon Sci-Fi Sister Sample Repo (CyberNeon Forge):** https://github.com/woojinlim530/cyberneon-forge-rpg-icons-free
 - **Free 24-Icon Lite ZIP on Gumroad ($0+):** https://sellerprohq.gumroad.com/l/obsidian-forge-rpg-lite
 
 ## Quick Engine Setup
